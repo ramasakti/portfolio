@@ -56,7 +56,7 @@ const experiences = [
   {
     period: "Mar 2024 — Sekarang\n2 tahun 8 bulan",
     role: "Fullstack Developer / Software Engineer",
-    company: "Perguruan Islam Raudlatul Jannah",
+    company: "Yayasan Masjid Raudlatul Jannah",
     detail: "Mengembangkan perpustakaan digital, aplikasi persuratan dengan generate surat otomatis, sistem inventaris, aplikasi kesiswaan untuk alumni, dan pencatatan bimbingan konseling. Mengintegrasikan layanan Gotenberg, OnlyOffice, Fabric API, REST API, SSO, serta WhatsApp gateway dan provider untuk otomatisasi pesan. Bertanggung jawab atas server VPS dengan 30 container aplikasi yang dikelola menggunakan Coolify.",
   },
   {
