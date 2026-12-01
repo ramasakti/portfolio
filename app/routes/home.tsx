@@ -11,11 +11,14 @@ export function meta({ }: Route.MetaArgs) {
 }
 
 const skills = [
+  { name: "Ubuntu", icon: "https://cdn.simpleicons.org/ubuntu/E95420" },
   { name: "JavaScript", icon: "https://cdn.simpleicons.org/javascript/F7DF1E" },
   { name: "PHP", icon: "https://cdn.simpleicons.org/php/777BB4" },
   { name: "C++", icon: "https://cdn.simpleicons.org/cplusplus/00599C" },
   { name: "Golang", icon: "https://cdn.simpleicons.org/go/00ADD8" },
   { name: "Docker", icon: "https://cdn.simpleicons.org/docker/00ADD8" },
+  { name: "Next", icon: "https://cdn.simpleicons.org/nextdotjs/000000" },
+  { name: "React", icon: "https://cdn.simpleicons.org/react/61DAFB" },
   { name: "Express", icon: "https://cdn.simpleicons.org/express/000000" },
   { name: "Elysia", icon: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMgqEH1BV7dXQyw3Q2nAu-QRsQHBxeOQl8Sc1gd0ThLw&s=10" },
   { name: "Laravel", icon: "https://cdn.simpleicons.org/laravel/FF2D20" },
@@ -26,7 +29,7 @@ const projects: { name: string; description: string; url: string; image?: string
   { name: "SIMSKUL", description: "Super app sekolah yang menghimpun berbagai aplikasi pendidikan dalam platform yang fleksibel.", url: "https://simskul.id"},
   { name: "Aplikasi Canvassing DPC PDIP Kabupaten Pasuruan", description: "Aplikasi pendataan kader yang melakukan pembagian bansos untuk mendukung koordinasi kampanye politik.", url: "https://github.com/AriTopan07/pdip-pasuruan" },
   { name: "CIKA", description: "Catatan keuangan otomatis melalui bot WhatsApp yang terhubung ke Google Spreadsheet milik setiap pengguna.", url: "https://cika.simskul.id" },
-  { name: "LogiTrack", description: "Mini ERP pergudangan dengan manajemen stok, transaksi keluar-masuk, dan surat jalan otomatis.", url: "#" },
+  { name: "Gudangia", description: "Mini ERP pergudangan dengan manajemen stok, transaksi keluar-masuk, dan surat jalan otomatis.", url: "https://gudangia.simskul.id" },
   { name: "BrideOps", description: "Aplikasi manajemen Wedding Organizer untuk inventaris, vendor, talent, penjadwalan, dan pembayaran bertahap.", url: "https://brideops.simskul.id" },
   { name: "GForm Exam", description: "Wrapper ujian online berbasis Google Form dan Safe Exam Browser yang menyembunyikan link ujian asli.", url: "https://github.com/ramasakti/gform-exam" },
   { name: "Arditama", description: "Landing page website sekolah SMP Arditama Waru Sidoarjo.", url: "https://smparditama.sch.id" },
